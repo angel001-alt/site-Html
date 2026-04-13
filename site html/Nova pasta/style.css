@@ -1,0 +1,70 @@
+body {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 80px 1fr 60px;
+  grid-template-areas:
+    "header header"
+    "aside main"
+    "footer footer";
+  height: 100vh;
+  margin: 0;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  grid-area: header;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: white;
+  
+ 
+}
+
+aside {
+  grid-area: aside;
+  background-color: #a5d6a7;
+  padding: 10px;
+}
+
+main {
+  grid-area: main;
+  background-color: #e8f5e9;
+  padding: 15px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+img {
+  width: 300px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}
